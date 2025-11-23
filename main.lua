@@ -89,8 +89,8 @@ end
 local HWID_CHECK_ENABLED = true -- Установите false чтобы отключить проверку HWID
 
 -- Pastebin URL для списка HWID
-local PASTEBIN_URL = "https://pastebin.com/ud5g2T3T"
-local PASTEBIN_RAW = "https://pastebin.com/raw/ud5g2T3T"
+local PASTEBIN_URL = "https://pastebin.com/8xZP7qGC"
+local PASTEBIN_RAW = "https://pastebin.com/raw/8xZP7qGC"
 
 -- Список разрешённых HWID (загружается из Pastebin или используется локальный)
 local WhitelistedHWIDs = {
