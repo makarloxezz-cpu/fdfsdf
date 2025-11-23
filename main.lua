@@ -1,4 +1,4 @@
--- BoogaX Simple Working GUI
+-- PhantomHub Working GUI
 -- Простой и рабочий интерфейс
 -- 
 -- ОПТИМИЗАЦИИ:
@@ -485,7 +485,7 @@ local function CreateHWIDAuthGUI()
     HeaderCorner.Parent = Header
     
     local Title = Instance.new("TextLabel")
-    Title.Text = "🔐 BoogaX HWID Authorization"
+    Title.Text = "🔐 PhantomHub HWID Authorization"
     Title.Font = Enum.Font.GothamBold
     Title.TextSize = 18
     Title.TextColor3 = Color3.fromRGB(255, 255, 255)
@@ -572,7 +572,7 @@ local function CreateHWIDAuthGUI()
             end
         end)
         game:GetService("StarterGui"):SetCore("SendNotification", {
-            Title = "BoogaX",
+            Title = "PhantomHub",
             Text = "HWID copied to clipboard!",
             Duration = 2
         })
@@ -611,7 +611,7 @@ local function CreateHWIDAuthGUI()
     local pastebinBtn = CreateAuthButton("Check Pastebin", Color3.fromRGB(255, 180, 50), function()
         task.spawn(function()
             game:GetService("StarterGui"):SetCore("SendNotification", {
-                Title = "BoogaX",
+                Title = "PhantomHub",
                 Text = "Checking Pastebin for your HWID...",
                 Duration = 2
             })
@@ -621,7 +621,7 @@ local function CreateHWIDAuthGUI()
                 -- Проверяем, авторизован ли теперь
                 if CheckHWID() then
                     game:GetService("StarterGui"):SetCore("SendNotification", {
-                        Title = "BoogaX",
+                        Title = "PhantomHub",
                         Text = "✅ Access granted! Your HWID is authorized!",
                         Duration = 3
                     })
@@ -637,7 +637,7 @@ local function CreateHWIDAuthGUI()
                 else
                     local currentHWID = GetHWID()
                     game:GetService("StarterGui"):SetCore("SendNotification", {
-                        Title = "BoogaX",
+                        Title = "PhantomHub",
                         Text = "Your HWID not found in Pastebin.\nCheck console for details.",
                         Duration = 5
                     })
@@ -651,7 +651,7 @@ local function CreateHWIDAuthGUI()
                 end
             else
                 game:GetService("StarterGui"):SetCore("SendNotification", {
-                    Title = "BoogaX",
+                    Title = "PhantomHub",
                     Text = "Failed to load from Pastebin! Check internet connection.",
                     Duration = 3
                 })
@@ -673,7 +673,7 @@ local function CreateHWIDAuthGUI()
                 end
             end)
             game:GetService("StarterGui"):SetCore("SendNotification", {
-                Title = "BoogaX",
+                Title = "PhantomHub",
                 Text = "Auto check stopped",
                 Duration = 2
             })
@@ -699,7 +699,7 @@ local function CreateHWIDAuthGUI()
                 local loaded = LoadHWIDsFromPastebin()
                 if loaded and CheckHWID() then
                     game:GetService("StarterGui"):SetCore("SendNotification", {
-                        Title = "BoogaX",
+                        Title = "PhantomHub",
                         Text = "✅ Access granted! Your HWID is authorized!",
                         Duration = 3
                     })
@@ -770,7 +770,7 @@ CreateMainGUI = function()
 
 -- Создание папки BoogaX при запуске
 local function CreateBoogaXFolder()
-    local folderPath = "BoogaX"
+    local folderPath = "PhantomHub"
     local success = false
     
     -- Пробуем создать папку через makefolder
